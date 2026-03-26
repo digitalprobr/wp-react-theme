@@ -1,0 +1,22 @@
+/*
+ Theme Name:   WP React Theme
+ Theme URI:    https://github.com/yourname/wp-react-theme
+ Author:       Your Name
+ Author URI:   https://yoursite.com
+ Description:  A headless-style WordPress theme powered by React.js for all front-end rendering. PHP handles routing and data injection; React handles all UI.
+ Version:      1.0.0
+ License:      GNU General Public License v2 or later
+ License URI:  http://www.gnu.org/licenses/gpl-2.0.html
+ Text Domain:  wp-react-theme
+ Tags:         react, headless, rest-api, modern
+*/
+
+/*
+ * This file is required by WordPress (must exist with the theme header).
+ * All styling is handled by Tailwind via the Vite-compiled CSS bundle.
+ * Only the mount-point rule below is kept to guarantee a visible root
+ * container before React+Tailwind finish loading.
+ */
+#wp-react-root {
+  min-height: 100vh;
+}
